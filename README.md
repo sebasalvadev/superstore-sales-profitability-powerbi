@@ -2,7 +2,7 @@
 
 Dashboard ejecutivo interactivo diseñado para monitorear el desempeño comercial, la evolución mensual de ingresos y la rentabilidad por categoría y segmento de clientes.
 
-![Vista general del dashboard](Dashboard_Superstore.png)
+![Vista general del dashboard](Dashboard_Superstore.jpg)
 
 ## Objetivos del Proyecto
 - Consolidar los indicadores clave de rendimiento (KPIs): **Ventas Totales ($2.30M)**, **Utilidad Total ($286.40K)**, **Margen de Rentabilidad (12.47%)** y **Total de Pedidos (5,009)**.
@@ -22,4 +22,4 @@ Dashboard ejecutivo interactivo diseñado para monitorear el desempeño comercia
 ## Archivos del Repositorio
 - `Dashboard_Superstore.pbix`: Archivo fuente interactivo de Power BI Desktop.
 - `Dashboard_Superstore.pdf`: Exportación ejecutiva en alta resolución vectorial.
-- `Dashboard_Superstore.png`: Vista previa del tablero.
+- `Dashboard_Superstore.jpg`: Vista previa del tablero.
