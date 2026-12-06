@@ -10,7 +10,7 @@ Dashboard ejecutivo interactivo diseñado para monitorear el desempeño comercia
 - Detectar oportunidades de optimización de márgenes comparando ventas vs. utilidad por categoría de producto.
 
 ## Arquitectura y Herramientas
-- **Modelado de Datos:** Esquema en estrella (*Star Schema*) compuesto por una tabla de hechos (`fact_ventas`) y dimensiones de clientes (`dim_clientes`), fecha (`dim_fecha`) y geografía (`dim_geografia`).
+- **Modelado de Datos:** Esquema en estrella (*Star Schema*), compuesto por una tabla de hechos (`fact_ventas`) y dimensiones de clientes (`dim_clientes`), fecha (`dim_fecha`), geografía (`dim_geografia`) y productos (`dim_productos`).
 - **Power BI & DAX:** Creación de medidas dinámicas (`DISTINCTCOUNT`, `SUM`, ratios de margen y formato personalizado).
 - **UI/UX:** Diseño minimalista en escala de grises y tarjetas blancas con jerarquía visual orientada a la toma de decisiones ejecutivas.
 
